@@ -2,17 +2,14 @@
 
 <img src="assets/logo.png" width="112" alt="阿狸 API Logo">
 
-# 阿狸 API
+# 阿狸 破甲API中转站
 
 **一个密钥，接入所有模型。**
 
-AI 模型 API 中转站：OpenAI 兼容接口 · 多模型统一接入 · 分组路由 · 用量实时可查
+AI破甲 模型 API 中转站：OpenAI 兼容接口 · 多模型统一接入 · 分组路由 · 用量实时可查
 
 [![官网](https://img.shields.io/badge/官网-lrmj.site-7fd1b9?style=for-the-badge)](https://lrmj.site)
-[![模型广场](https://img.shields.io/badge/模型广场-分组与模型-3a3f47?style=for-the-badge)](https://lrmj.site/model-plaza)
-[![QQ 群](https://img.shields.io/badge/QQ%20群-225951167-3a3f47?style=for-the-badge)](https://down.lrmj.site/getting-started/#contact)
-[![合作联系](https://img.shields.io/badge/合作%20QQ-1284536496-3a3f47?style=for-the-badge)](#反馈与交流)
-
+[![QQ 群](https://img.shields.io/badge/QQ%20群-1067142777-3a3f47?style=for-the-badge)](https://down.lrmj.site/getting-started/#contact)
 </div>
 
 > 本仓库是阿狸 API 的项目主页，用于发布公告与收集反馈，不包含站点源码、配置与任何凭据。
@@ -63,9 +60,8 @@ curl https://lrmj.site/v1/chat/completions \
 
 ## 反馈与交流
 
-- 提交问题：在本仓库 [Issues](../../issues) 中描述问题、发生时间与错误提示，截图请遮挡 API Key 与个人信息
-- QQ 群：**225951167**（安装与账户咨询）
-- 合作联系：QQ **1284536496**
+
+- QQ 群：**1067142777**
 
 ---
 
